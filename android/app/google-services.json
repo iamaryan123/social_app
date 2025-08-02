@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265382999809",
+    "project_id": "social-app-83dfe",
+    "storage_bucket": "social-app-83dfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265382999809:android:865a20f60f9ffa137bcd00",
+        "android_client_info": {
+          "package_name": "com.technosoft.crm_max"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArcWIXAnS97oRgPJjLDHxA4veWvwgJTW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

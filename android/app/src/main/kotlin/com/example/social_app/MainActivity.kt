@@ -1,0 +1,5 @@
+package com.technosoft.crm_max
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity: FlutterActivity()
